@@ -14,6 +14,54 @@ export interface GeoNewsItem {
 // GEO行业资讯列表（按日期倒序，最新的在前面）
 export const geoNewsItems: GeoNewsItem[] = [
   {
+    id: 206,
+    title: 'AI搜索已占典型站点Google总点击16.0%：SiteGuru千站实测，GSC细分URL有71.1%出现AI点击大于Web总数；QRG 15个月来首次修订',
+    summary: '筋斗云SEO 12月14日周报（12.07–12.13）：SiteGuru追踪逾千家网站显示，AI搜索已占典型站点Google总点击的16.0%，同期总点击中位数下降14.4%；Search Engine Land 9站审计发现按国家或设备过滤单个URL时，19,395行中13,794行（71.1%）出现AI点击或展示大于Web总数的统计冲突（全站汇总行异常率0.34%）。Google 12月10日修订《搜索质量评估指南》至189页，为2025年9月以来首次，新增复合查询、HM+评分档位与“虚假年份”低质判定；ChatTrak显示ChatGPT对Reddit引用占比从6.8%降至0.7%、.gov从1.4%升至8.2%。',
+    source: '筋斗云SEO全球SEO与AI搜索周报（2026/12/14，12.07–12.13）；引SiteGuru、Search Engine Land、Search Engine Roundtable、ChatTrak',
+    date: '2026-12-14',
+    tags: ['GEO', '监测', '搜索质量指南', 'ChatGPT', '数据口径'],
+    content: `核心信息：
+1. 规模：SiteGuru跟踪逾千家站点，AI搜索已占典型站点Google总点击16.0%，同期总点击中位数下降14.4%。这是工具商自有客户样本，且同期叠加多次算法更新，不能当作全行业恒定值。
+2. 口径坑：Search Engine Land 9站审计，按国家或设备过滤单个URL时，19,395行中13,794行（71.1%）出现AI点击或展示大于Web总数的矛盾；不加过滤的全站汇总行异常率仅0.34%。细分视图不要用减法倒推传统点击。
+3. 评估指南变了：Google 12月10日把QRG从182页修订到189页，15个月来首次；新增“复合查询”章节、位于Highly Meets与Fully Meets之间的HM+档位，并把只改标题冒充“2027年最佳”的旧页列入轻度误导主内容。
+4. 引用结构在漂移：ChatTrak（偏消费品监测）显示GPT-5.6上线后，ChatGPT对Reddit引用占比从6.8%降至0.7%，.gov站点从1.4%升至8.2%。靠铺Reddit软文的做法要重估，权威机构源权重上升。
+5. 对GEO交付：报告里把“AI点击占Google总点击比例”与“AI引荐占全站流量比例”分开写；GSC的AI数据合并AI Overviews与AI Mode、不返回排名位置，按query分组会报400。
+6. 边界：SiteGuru为工具商自有样本；ChatTrak样本偏消费品；QRG用于人工评估打分，不是实时排名开关。
+`,
+  },
+  {
+    id: 207,
+    title: 'GEO提出者团队Curium出隐身融资900万美元：2026年AI可见度赛道5轮融资合计约3.39亿美元，Profound估值18亿美元；同周Google AI Overviews外链占比从71%回落至15%',
+    summary: 'Princeton 2023年GEO论文作者团队创办的Curium于12月9日出隐身，完成900万美元种子轮，General Catalyst领投，Nexus Venture Partners与Vicus Ventures参投；公司称6个月内签约20家企业客户（含NYSE、HelloFresh、Béis、Superpower）并达到200万美元ARR，目标100家客户，均为公司自报未审计。CTC Decoded统计2026年AI可见度/GEO领域5笔公开融资合计约3.392亿美元：Profound两轮（2月9600万美元C轮、9月1.8亿美元D轮，估值18亿美元）、Bluefish 4300万美元B轮、Azoma 1120万美元A轮、Curium 900万。同周Peec AI经Search Engine Roundtable披露的数据显示，含外部链接的Google AI Overviews占比在12月11日降至15.0%，9月改版后曾达71%。',
+    source: 'CTC Decoded（2026/12/12–13，综合Curium公告、Business Standard、Search Engine Watch等）；Business of GTM（2026/12/10）；Search Engine Roundtable转引Peec AI（2026/12/11）',
+    date: '2026-12-13',
+    tags: ['GEO', '融资', 'Curium', '可见度', 'Google'],
+    content: `核心信息：
+1. 谁在拿钱：Curium联合创始人Ameet Deshpande、Vishvak Murahari、Karthik Narasimhan是2023年提出GEO的Princeton论文作者；12月9日出隐身，900万美元种子轮由General Catalyst领投，Nexus与Vicus参投。
+2. 商业化口径：公司称6个月签下20家企业客户（NYSE、HelloFresh、Béis、Superpower及印度护肤/地产/零售/教育品牌），达到200万美元ARR，客户在90天内成为AI首选品牌的概率高2.3倍。全部为公司自报，未经第三方审计；HelloFresh数据衡量的是推荐率不是订单。
+3. 赛道总额：CTC Decoded按公开披露统计2026年5笔AI可见度/GEO融资合计约3.392亿美元——Profound 9600万C轮（2月）、Bluefish 4300万B轮（4月）、Profound 1.8亿D轮（9月，估值18亿美元）、Azoma 1120万A轮（10月）、Curium 900万种子轮（12月）。仅计公开轮次，非穷尽。
+4. 赛道在分叉：一类做监测（跑提示词、追踪提及与引用），一类做执行（写内容、修事实、投放）。Curium直接卖“我们来做GEO里的O”；执行侧能替代代理与内容预算，但效果最难证明。
+5. 平台风险：Peec AI经Search Engine Roundtable披露，含外部链接的AI Overviews占比9月改版后一度冲到71%，12月11日回落至15.0%。品牌10月“涨了”可能什么都没做，12月“跌了”也可能没做错——可见度随平台规则摆动。
+6. 签合同前四问：结果指标是什么（要AI引荐带来的点击/线索/销售，而非可见度分数）；有没有对照组；内容归谁负责并过法务；模型更新时供应商如何标注与复盘。
+`,
+  },
+  {
+    id: 208,
+    title: '17家AI中英双语实测：中文提问前10名120席中44席是中国产品、英文只剩3席；Perplexity 120个回答引用2346个网页，前12大信源9个是品牌官网',
+    summary: 'SAG 12月1日发布的中英双语调查覆盖17家AI（欧美8家：ChatGPT、Claude、Gemini、Grok、Meta AI、Le Chat、Perplexity、Amazon Nova；中国9家：DeepSeek、豆包、通义千问、Kimi、智谱清言、文心一言、腾讯元宝、MiniMax、阶跃星辰）、12个品类×5问，共2,039个回答。12个品类前10名共120席：中文提问44席为中国产品，英文提问仅3席；用中文问，欧美AI推荐品牌中30.9%是中国品牌，用英文问中国AI推荐中仅1.9%；英文回答被17家AI全提到的品牌35个、中文17个，中文出现517个不同品牌、英文355个。Perplexity 120个回答引用2,346个网页、来自933个站点，前12大被引站点9个是品牌官网或博客；被引网页约45.6%属“最佳XX/对比/推荐”类盘点文（英文65.5%、中文26.5%）。除Perplexity外其余16家不联网，每题只问一次。',
+    source: 'SAG（s-a-g.app）《全球 17 家主流 AI 推荐哪些品牌？》2026/12/01',
+    date: '2026-12-01',
+    tags: ['GEO', 'AI搜索', '中英双语', 'Perplexity', '引用研究'],
+    content: `核心信息：
+1. 测试设计：17家AI×12品类×5个买家问题×中英两套，共2,039个回答；问题里不提品牌；除Perplexity外16家不联网，只凭已有知识作答。
+2. 语言比AI国籍更能决定推荐谁：12品类前10名120席，中文提问44席是中国产品，英文提问只剩3席。中文问时欧美AI推荐品牌中中国品牌占30.9%，英文问时中国AI推荐中只占1.9%——不是中国AI偏爱中国品牌，是提问语言在起作用。
+3. 竞争格局：英文回答更集中（17家全体提到的品牌35个，中文17个），中文回答更分散（517个不同品牌 vs 英文355个）。中文语境头部未定型，长尾品牌还有挤进去的机会。
+4. 联网AI读什么：Perplexity 120个回答引用2,346个网页、933个站点；被引最多的12个站点9个是品牌官网/博客，pcmag、163.com为媒体站，jiandaoyun.com为其他站。按URL关键词粗算，45.6%被引网页是“最佳XX/对比/推荐”盘点文——英文提问65.5%，中文26.5%。
+5. 被引不等于被记住：ueeshop.com被引用27次，但电商独立站品类17家AI只有2家提到Ueeshop。联网引擎读得到你，不联网引擎未必记得你。
+6. 交付动作：客户用什么语言提问就用什么语言测；想进联网答案，先争取进入“最佳XX”盘点文，或自己写对竞品也公允的对比页；报告注明单次回答、App可能联网/个性化，结果不能与App端等同。
+`,
+  },
+  {
     id: 203,
     title: 'YouTube成Google AI答案被引最多的域名：AI Overviews引用答案中占37.19%、AI Mode 27.42%，ChatGPT只有0.13%排第361位',
     summary: 'Profound 11月24日研究覆盖六个AI平台、美国英语提示词（2026年8—10月）、370万+被引域名：YouTube在至少引用一个来源的Google AI Overviews答案中出现率37.19%，AI Mode为27.42%，两个入口都排第一；Perplexity 3.51%、Gemini 1.60%、Claude 0.78%、ChatGPT 0.13%（第361位）。11月11—18日统计显示，被Google三套AI体验引用的长视频中69.3%播放量不足1万、37.6%不足1000。研究未披露样本量，也不证明改标题能提升引用。',
