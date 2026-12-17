@@ -14,6 +14,54 @@ export interface GeoNewsItem {
 // GEO行业资讯列表（按日期倒序，最新的在前面）
 export const geoNewsItems: GeoNewsItem[] = [
   {
+    id: 209,
+    title: '2026中国新媒体大会杭州闭幕，浙报、新华报业、四川日报、澎湃集体展示GEO布局：截至12月7日至少15家省市行业媒体入场，人民网“人民信源”12月3日联合阿里云、京东、中国中车发布',
+    summary: '2026中国新媒体大会12月14–16日在杭州举行，浙江日报报业集团（传播大脑“灵启”GEO优化平台）、新华报业传媒集团（新华之光GEO（园区）信息服务平台）、四川日报报业集团展示GEO探索，澎湃新闻12月15日在“智媒·未来”论坛介绍“可信GEO”四个生态位。据《中国新闻出版广电报》12月8日报道，11月报业媒体GEO平台密集上线——广州日报“大洋GEO”（11月6日）、河南日报社“河信GEO”（11月17日）、长江日报“大武汉可信GEO”（11月18日）、甘肃日报社“甘溯可信GEO”（11月19日）、新华报业“新华之光GEO（园区）”（11月30日启动）等，20多天8家；截至12月7日省级、地市级、行业媒体中至少15家已开展布局。人民网12月3日发布“人民信源”伙伴计划和服务平台，生态伙伴含阿里千问、科大讯飞等模型应用伙伴与中国中车、保利集团、国家管网等信源共建伙伴。',
+    source: '浙江在线（2026/12/15，记者陈卓妤）；《中国新闻出版广电报》2026/12/08（观媒网转载）；人民网经济·科技（2026/12/03）；澎湃新闻/上报人（2026/12/15）；GEO Labs内参（2026/12/11）',
+    date: '2026-12-16',
+    tags: ['GEO', '媒体', '权威信源', '人民网', '中国'],
+    content: `核心信息：
+1. 会场：2026中国新媒体大会12月14–16日在杭州举行。浙江日报报业集团展示传播大脑“灵启”GEO优化平台，可监测多款大模型对各类问题的回答并记录品牌是否被提及、采信、曝光与提及顺序；新华报业传媒集团展示“新华之光GEO（园区）信息服务平台”；四川日报报业集团表示GEO也兼顾地方产业信息与公共信息守护；澎湃新闻12月15日下午在“智媒·未来”技术应用论坛介绍其可信GEO定位——权威信源提供者、公共语境解释者、事实核查参与者、传播治理协同者。
+2. 规模：据《中国新闻出版广电报》12月8日报道，11月报业媒体与GEO密集相遇——广州日报“大洋GEO”（11月6日）、河南日报社“河信GEO”（11月17日，全省党报GEO可信信源矩阵同步启动）、长江日报“大武汉可信GEO”（11月18日）、甘肃日报社“甘溯可信GEO”（11月19日）、新华报业“新华之光GEO（园区）”（11月30日启动）等，20多天8家；截至12月7日，省级、地市级、行业媒体中至少15家已开展布局（该报统计口径）。
+3. 央媒：新华网5月发布新华GEO智能体平台并牵头制定《生成式引擎优化（GEO）可信信息传播与信息生态治理规范》；中国青年网做“青源·青年品牌GEO服务平台”；人民网12月3日发布“人民信源”伙伴计划和服务平台，生态伙伴分三类：阿里千问、科大讯飞等模型应用伙伴，中国中车、保利集团、国家管网等信源共建伙伴，以及天津市大数据协会等（人民网经济·科技12月3日）。
+4. 媒体怎么做：传播大脑GEO平台负责人胡俊杰称GEO无法百分之百锁定AI输出，只能提高内容被采信的概率；运营按监测记录定位短板，补内容、做结构化优化。新华报业称正在搭可信语料数据底座，把经过审核的权威稿件变成可供模型调用的引用素材。
+5. 反面案例：央视3·15晚会曝光“AI投毒”黑产——批量编造虚构产品Apollo-9手环软文，模型抓取后当真写入推荐；浙江在线提醒社交平台上大量GEO教程和“付费就能进AI回答”的服务需提高警惕。
+6. 边界：15家/8家为报社统计口径，未逐家核验；报道中未见大模型平台公开说明采信这些媒体语料，媒体GEO平台能否被AI引用仍取决于平台收录与采信规则（GEO Labs内参12月11日亦把此列为可观察变量）。
+`,
+  },
+  {
+    id: 210,
+    title: 'Google把生成式AI流量开放进API与GA4：GSC新增scope=generativeAi、回溯至5月18日但无query行与平均排名，GA4生成式AI报表不能与会话合并；Phia实测Claude、Gemini约99.9%的AI购物访问被品牌后台记成direct',
+    summary: '12月9日起Google Search Analytics API支持可选scope参数，设为generativeAi返回AI Overviews、AI Mode与Discover生成式AI功能的点击、展示、CTR，历史回溯至2026年5月18日，仅支持web/webMultimodal/discover，不返回平均排名与query级明细；YouTube、Instagram、TikTok、X等platform properties同步进入API与BigQuery导出。12月10日Google Analytics“What\'s new”宣布新增生成式AI报表（按页面/国家/设备的impression、click、CTR），需先关联Search Console属性，数据自5月18日起，且与会话、活跃用户、关键事件分开显示、不能合并。第三方测量同样有盲区：Phia 12月16日报告称11月15日–12月7日ChatGPT占AI辅助购物journey 77.2%、Claude 14.5%、Gemini 7.1%，但ChatGPT会自动加utm_source=chatgpt.com而Claude/Gemini不加，其访问的99.99%和99.9%在品牌分析里被记成direct；同日购买率ChatGPT 5.91%>Claude 5.67%>Perplexity 5.64%>Gemini 5.33%>Email 5.21%>SMS 4.93%。',
+    source: 'Google Search Central发布说明（2026/12/09）；OpenTools（2026/12/15）；Answer Engine Daily（2026/12/15，引Google Analytics“What\'s new”12/10）；PR Newswire/Phia《2026 State of AI Commerce & The Dark AI Economy》（2026/12/16）',
+    date: '2026-12-15',
+    tags: ['GEO', '监测', 'Search Console', 'GA4', 'Phia'],
+    content: `核心信息：
+1. GSC API：12月9日起Search Analytics API新增可选scope参数，设为generativeAi即返回AI Overviews、AI Mode及Discover生成式AI功能带来的点击、展示和CTR；历史回溯至2026年5月18日；仅支持web、webMultimodal、discover三种搜索类型；不返回平均排名和query级明细；不传scope默认overall（含生成式AI）；已有集成不受影响；YouTube、Instagram、TikTok、X等platform properties同步进入API与BigQuery批量导出（siteUrl带sc-creator-profile:前缀，历史自账号验证日起）。
+2. 界面侧配套：12月1日Search Console上线AI点击与平均CTR、AI query分组与impression share（按0–20%至80–100%五段区间显示，仅对展示>100的分组给出）、platform properties生成式AI报表、property groups统一视图。Google称AI提问多为一次性长尾，出于隐私不开放单条query，分组数据也不在API中。
+3. GA4：12月10日“What\'s new in Google Analytics”宣布新增生成式AI报表，按页面、国家、设备给出impression、click、CTR；前提是把Search Console属性与Analytics的Web数据流关联；数据自2026年5月18日开始；指标与会话、活跃用户、关键事件“分开显示”，不能合并计算，因此无法知道用户从AI答案点进站后做了什么；Search Console数据延迟48小时、最长保留16个月。
+4. 第三方测量缺口：Phia 12月16日报告称11月15日–12月7日样本中，ChatGPT占AI辅助购物journey 77.2%、Claude 14.5%、Gemini 7.1%；ChatGPT会给链接自动加utm_source=chatgpt.com，Claude与Gemini不加，导致其访问的99.99%与99.9%在品牌分析里显示为普通direct流量——只看referral标签会得出“只有ChatGPT”的错觉。
+5. 转化侧：同日购买率ChatGPT 5.91%、Claude 5.67%、Perplexity 5.64%、Gemini 5.33%，均高于自有Email 5.21%与SMS 4.93%；网络星期一ChatGPT引流保持黑五水平的99%，创作者与社交渠道回落9%–27%；黑五周ChatGPT引荐加购率是Pinterest的3倍以上，66.2%的产品页点击流向Top25以外的零售商。
+6. 口径边界：Phia把“访问AI助手后10分钟内到零售商品页”计为AI辅助购物（含切换标签），是AI-assisted而非referral归因，样本为其自有平台数据、属供应商自报。给客户的报告里应把“AI点击占全站点击比”“AI引荐流量”“AI辅助购物”三套口径分开写。
+`,
+  },
+  {
+    id: 211,
+    title: 'OpenAI授权三家中国代理卖ChatGPT广告：蓝色光标旗下BlueMedia、飞书深诺、钛动科技可帮出海企业投放，携程、TCL广告已出现在ChatGPT搜索；同日OpenAI称前1000大网站对ChatGPT智能体屏蔽率两周降逾一半',
+    summary: '快科技12月15日（新浪科技转载）与Morketing 12月16日Daily Brief：OpenAI已与蓝色光标旗下BlueMedia、飞书深诺、钛动科技三家中国广告公司建立合作，帮助中国企业通过ChatGPT向海外用户投放广告；OpenAI确认合作，并表示ChatGPT目前未在中国大陆和香港提供服务，但当地企业可通过授权广告合作伙伴在其他市场触达ChatGPT用户；部分用户在ChatGPT中搜索时已能看到携程、TCL的品牌广告。另据21世纪经济报道12月13日引内部财务数据，OpenAI广告业务11月营收进度落后四季度目标近20%，大型广告主预算难落地、小型广告主留存困难。12月16日财联社报道，OpenAI应用平台负责人Glen Coates称11月约两周内互联网前1000大网站对ChatGPT智能体的屏蔽率降低一半以上，亚马逊、eBay、美国联合航空仍设限；OpenAI用数字签名核验云端浏览器访问来源，并与Shopify商讨结账“人工确认”；Adobe称11月30日“网络星期一”从AI工具跳转到美国零售网站的访问量同比增长91%。',
+    source: '快科技/新浪科技（2026/12/15）；Morketing Daily Brief 12.16（2026/12/16）；财联社（2026/12/16，编辑李莹）；21世纪经济报道（2026/12/13，转引）',
+    date: '2026-12-16',
+    tags: ['GEO', 'ChatGPT', '广告', 'AI智能体', '出海'],
+    content: `核心信息：
+1. 广告侧：OpenAI已授权蓝色光标旗下BlueMedia、飞书深诺、钛动科技三家中国广告代理，服务想通过ChatGPT触达海外用户的中国企业；OpenAI确认合作并强调ChatGPT不在中国大陆与香港提供服务；已有用户称在ChatGPT搜索时看到携程、TCL广告（快科技12月15日/新浪科技，Morketing 12月16日）。
+2. 生意成色：21世纪经济报道12月13日引内部财务数据称，OpenAI广告业务11月营收落后四季度目标近20%，大客户预算难转化为实际投放、小客户留存承压；该数据未经OpenAI确认。
+3. 智能体侧：OpenAI应用平台负责人Glen Coates称11月约两周内，互联网前1000大网站对ChatGPT智能体的屏蔽率下降一半以上；亚马逊、eBay、美国联合航空仍设限制，美联航2026年11月称用户把账户交给第三方智能体有敏感信息泄露与误购风险。
+4. 放行机制：OpenAI开发者文件显示ChatGPT云端浏览器的访问请求可通过数字签名核验来源；Coates称正与Shopify商讨在结账等环节加入“人工确认”，证明用户本人已明确同意。
+5. 需求侧：Adobe数据称11月30日“网络星期一”当天从AI工具跳转到美国零售网站的访问量同比增长91%；麦肯锡与ICSC 4月报告预计到2030年AI智能体在美国消费者零售市场最高可带动1万亿美元收入。
+6. 对GEO的含义：AI助手里“付费广告位”和“自然答案引用”是两条独立路径——广告买的是答案下方的赞助位，GEO争的是答案正文与信源列表；中国品牌出海要看目标市场（ChatGPT在中国大陆/香港不可用），做国内则以豆包、DeepSeek、元宝、千问、Kimi等为主场；智能体被放行的比例决定“被推荐”之后能否真的下单。
+`,
+  },
+  {
     id: 206,
     title: 'AI搜索已占典型站点Google总点击16.0%：SiteGuru千站实测，GSC细分URL有71.1%出现AI点击大于Web总数；QRG 15个月来首次修订',
     summary: '筋斗云SEO 12月14日周报（12.07–12.13）：SiteGuru追踪逾千家网站显示，AI搜索已占典型站点Google总点击的16.0%，同期总点击中位数下降14.4%；Search Engine Land 9站审计发现按国家或设备过滤单个URL时，19,395行中13,794行（71.1%）出现AI点击或展示大于Web总数的统计冲突（全站汇总行异常率0.34%）。Google 12月10日修订《搜索质量评估指南》至189页，为2025年9月以来首次，新增复合查询、HM+评分档位与“虚假年份”低质判定；ChatTrak显示ChatGPT对Reddit引用占比从6.8%降至0.7%、.gov从1.4%升至8.2%。',
